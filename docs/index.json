@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-11-30T07:55:02.499256+00:00",
+  "updated_at": "2026-11-30T13:40:22.806566+00:00",
   "items": [
+    {
+      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+      "date": "Sun, 29 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
@@ -173,12 +179,6 @@
       "title": "Libya: UN mission urges probe into Benghazi port attacks",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
       "date": "Mon, 23 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-      "date": "Sun, 22 Nov 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,12 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-to-convene-russian-and-ukrainian-representatives-at-the-white-house/",
       "date": "Tue, 03 Nov 2026 12:32:47 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
+      "date": "Sun, 22 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
