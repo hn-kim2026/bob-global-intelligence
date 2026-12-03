@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-03T08:54:31.760502+00:00",
+  "updated_at": "2026-12-03T14:37:08.555993+00:00",
   "items": [
+    {
+      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
@@ -14,7 +32,7 @@
       "source": "UN News"
     },
     {
-      "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
       "date": "Wed, 02 Dec 2026 12:00:00 +0000",
       "source": "UN News"
@@ -161,24 +179,6 @@
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
       "date": "Fri, 27 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Putting survivors at the centre of gender-based violence services",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-      "date": "Thu, 26 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Maritime trade stagnates amid geopolitical uncertainty",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
-      "date": "Thu, 26 Nov 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-diwali-1f71/",
       "date": "Sun, 08 Nov 2026 17:47:27 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Putting survivors at the centre of gender-based violence services",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
+      "date": "Fri, 27 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
+      "date": "Thu, 26 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Maritime trade stagnates amid geopolitical uncertainty",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+      "date": "Thu, 26 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Presidential Message on Honoring the American Flag",
