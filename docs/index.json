@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-04T13:38:27.361164+00:00",
+  "updated_at": "2026-12-04T19:26:10.151414+00:00",
   "items": [
+    {
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
@@ -161,24 +179,6 @@
       "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
       "date": "Sun, 29 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "date": "Sun, 29 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-      "date": "Sun, 29 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "date": "Sat, 28 Nov 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trumps-fostering-the-future-together-grows-its-international-momentum-across-the-united-states-asia-europe-and-the-caribbean/",
       "date": "Tue, 10 Nov 2026 18:22:09 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "date": "Sun, 29 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "date": "Sun, 29 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+      "date": "Sat, 28 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
