@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-04T07:43:48.286733+00:00",
+  "updated_at": "2026-12-04T13:38:27.361164+00:00",
   "items": [
+    {
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
@@ -172,12 +178,6 @@
     {
       "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "date": "Sat, 28 Nov 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
       "date": "Sat, 28 Nov 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,12 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trumps-fostering-the-future-together-grows-its-international-momentum-across-the-united-states-asia-europe-and-the-caribbean/",
       "date": "Tue, 10 Nov 2026 18:22:09 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "date": "Sat, 28 Nov 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Presidential Message on National American History and Founders Month",
