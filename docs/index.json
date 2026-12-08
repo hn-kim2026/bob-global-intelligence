@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-07T19:42:50.862597+00:00",
+  "updated_at": "2026-12-08T02:12:46.944671+00:00",
   "items": [
     {
-      "title": "Security Council Live: Myanmar crisis in the spotlight",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Live: Myanmar crisis in the spotlight",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
       "date": "Mon, 07 Dec 2026 12:00:00 +0000",
       "source": "UN News"
@@ -161,24 +179,6 @@
       "title": "New West Africa sea tragedy believed to leave more than 100 dead",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
       "date": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
-      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-997-h-r-1703-h-r-1945-and-h-r-7730-signed-into-law/",
       "date": "Tue, 10 Nov 2026 21:03:39 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
