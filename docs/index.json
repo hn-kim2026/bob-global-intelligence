@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-08T07:39:49.308863+00:00",
+  "updated_at": "2026-12-08T13:37:00.778019+00:00",
   "items": [
+    {
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Aiming Higher initiative increases education opportunities for young refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
@@ -160,24 +178,6 @@
     {
       "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
       "date": "Wed, 02 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-997-h-r-1703-h-r-1945-and-h-r-7730-signed-into-law/",
       "date": "Tue, 10 Nov 2026 21:03:39 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+      "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
