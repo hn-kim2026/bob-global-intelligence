@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-09T08:09:20.163937+00:00",
+  "updated_at": "2026-12-09T13:59:50.307895+00:00",
   "items": [
+    {
+      "title": "Malaria efforts have saved 15 million lives since 2000 - but progress is slowing",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
@@ -167,18 +179,6 @@
       "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
       "date": "Fri, 04 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,18 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-alzheimers-disease-awareness-month-59dc/",
       "date": "Wed, 11 Nov 2026 03:14:47 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "date": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Presidential Message on Critical Infrastructure Security and Resilience Month",
