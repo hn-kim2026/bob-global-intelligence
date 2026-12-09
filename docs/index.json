@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-09T13:59:50.307895+00:00",
+  "updated_at": "2026-12-09T19:24:39.715267+00:00",
   "items": [
     {
-      "title": "Malaria efforts have saved 15 million lives since 2000 - but progress is slowing",
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
       "date": "Wed, 09 Dec 2026 12:00:00 +0000",
       "source": "UN News"
@@ -160,24 +178,6 @@
     {
       "title": "Gaza: Suspected meningitis cases quadruple",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
       "date": "Fri, 04 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-alzheimers-disease-awareness-month-59dc/",
       "date": "Wed, 11 Nov 2026 03:14:47 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
