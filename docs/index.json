@@ -1,186 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:47:01.376606+00:00",
+  "updated_at": "2026-12-21T15:33:34.751993+00:00",
   "items": [
-    {
-      "title": "The courage to speak out and defend human rights",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "date": "Sat, 19 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: How do we make peace last?",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Ukraine: War and cold forced nearly 4 million to flee",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Child homicide rates in Latin America and Caribbean triple global average",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: Ukraine under fire",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
     {
       "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
@@ -360,6 +180,186 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
       "date": "Fri, 20 Nov 2026 19:41:38 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "date": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: How do we make peace last?",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Ukraine: War and cold forced nearly 4 million to flee",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Ukraine under fire",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+      "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Presidential Message on National Rural Health Day",
@@ -1790,5 +1790,7 @@
       "source": "UN News"
     }
   ],
-  "feed_errors": []
+  "feed_errors": [
+    "UN News: not well-formed (invalid token): line 1, column 0"
+  ]
 }
