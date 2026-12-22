@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-22T14:10:52.677278+00:00",
+  "updated_at": "2026-12-22T23:12:37.353270+00:00",
   "items": [
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "As super El Niño peaks, impact will last through 2027",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
@@ -155,30 +179,6 @@
       "title": "Ukraine: War and cold forced nearly 4 million to flee",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
       "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,30 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/",
       "date": "Sat, 21 Nov 2026 02:33:50 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "H.R. 10167 – Common Cents Act",
