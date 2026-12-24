@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-24T06:14:23.569602+00:00",
+  "updated_at": "2026-12-24T14:03:00.379520+00:00",
   "items": [
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
@@ -166,18 +178,6 @@
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
       "date": "Thu, 17 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,18 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
       "date": "Mon, 23 Nov 2026 19:20:12 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
