@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T13:26:42.506329+00:00",
+  "updated_at": "2026-12-27T22:21:32.641739+00:00",
   "items": [
+    {
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
@@ -167,18 +179,6 @@
       "title": "The courage to speak out and defend human rights",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
       "date": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "date": "Sat, 19 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,18 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
       "date": "Wed, 25 Nov 2026 12:01:00 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "date": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
