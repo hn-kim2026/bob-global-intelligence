@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T22:21:32.641739+00:00",
+  "updated_at": "2026-12-28T06:46:18.004254+00:00",
   "items": [
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Escalating violence forces thousands to flee in Sudan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
@@ -172,12 +178,6 @@
     {
       "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "The courage to speak out and defend human rights",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
       "date": "Sun, 20 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,12 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
       "date": "Wed, 25 Nov 2026 12:01:00 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
