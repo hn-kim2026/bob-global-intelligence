@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-29T07:15:04.712776+00:00",
+  "updated_at": "2026-12-29T20:01:38.046024+00:00",
   "items": [
+    {
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: US attack on Cuba",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Afghanistan faces deepening humanitarian crisis in 2027",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
@@ -161,24 +179,6 @@
       "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
       "date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "As super El Niño peaks, impact will last through 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
     {
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
       "date": "Mon, 30 Nov 2026 17:34:19 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "As super El Niño peaks, impact will last through 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
