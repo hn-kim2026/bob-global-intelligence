@@ -1,186 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:38:52.650979+00:00",
+  "updated_at": "2026-12-31T06:33:10.002446+00:00",
   "items": [
-    {
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Security Council LIVE: US attack on Cuba",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Haitians want ‘future with hope’: UN deputy chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "12 reasons to be optimistic about global health in 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Escalating violence forces thousands to flee in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-      "date": "Sat, 26 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "date": "Fri, 25 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "date": "Fri, 25 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN80: What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
     {
       "title": "President Trump Signed 65 Congressional Bills Into Law",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
@@ -360,6 +180,186 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
       "date": "Thu, 03 Dec 2026 00:10:30 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Security Council LIVE: US attack on Cuba",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "date": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "date": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "date": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN80: What’s changed, what’s next and why UN reform matters",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
@@ -2096,5 +2096,7 @@
       "source": "UN News"
     }
   ],
-  "feed_errors": []
+  "feed_errors": [
+    "UN News: not well-formed (invalid token): line 1, column 0"
+  ]
 }
