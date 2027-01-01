@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-31T19:54:40.150645+00:00",
+  "updated_at": "2027-01-01T07:01:39.782093+00:00",
   "items": [
+    {
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "date": "Thu, 31 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "Gaza and West Bank: Palestinians still facing death and violence",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
@@ -172,12 +178,6 @@
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
       "date": "Wed, 23 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,12 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
       "date": "Thu, 03 Dec 2026 00:13:52 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
