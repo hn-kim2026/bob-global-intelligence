@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-02T06:32:10.914491+00:00",
+  "updated_at": "2027-01-02T18:28:19.733060+00:00",
   "items": [
+    {
+      "title": "Iran: Civilians face ‘further death, destruction and suffering’ as war reignites, warns Türk",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169100",
+      "date": "Sat, 02 Jan 2027 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "date": "Sat, 02 Jan 2027 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169099",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "source": "UN News"
+    },
     {
       "title": "The tour guides who open the UN’s doors to the world",
       "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
@@ -160,24 +178,6 @@
     {
       "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "source": "UN News"
-    },
-    {
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
       "date": "Thu, 24 Dec 2026 12:00:00 +0000",
       "source": "UN News"
     },
@@ -360,6 +360,24 @@
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
       "date": "Thu, 03 Dec 2026 00:13:52 +0000",
       "source": "White House briefings"
+    },
+    {
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "source": "UN News"
     },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
